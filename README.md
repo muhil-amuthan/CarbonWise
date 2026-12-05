@@ -1,5 +1,14 @@
 # 🌍 CarbonWise — Grid Carbon Intensity Advisor
 
+> **In one minute:** A Streamlit application that estimates electricity-grid carbon intensity from an energy mix and explains the result with visualizations and sustainability suggestions.
+>
+> **Who this is for:** Learners and teams exploring carbon accounting, Python data analysis and energy sustainability.
+>
+> **Quick start:** Install the Python requirements and launch `streamlit run app.py`.
+>
+> **Explore:** Start with the features and workflow below, then follow the setup instructions before running the project.
+
+
 > A real-time carbon intensity estimation system that helps users understand the environmental impact of electricity consumption by estimating the carbon intensity (gCO₂/kWh) of the power grid based on the electricity generation mix.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
