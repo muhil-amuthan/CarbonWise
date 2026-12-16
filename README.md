@@ -1,5 +1,11 @@
 # 🌍 CarbonWise — Grid Carbon Intensity Advisor
 
+## 🔗 Project Links
+
+- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
+- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/CarbonWise)
+- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+
 > **In one minute:** A Streamlit application that estimates electricity-grid carbon intensity from an energy mix and explains the result with visualizations and sustainability suggestions.
 >
 > **Who this is for:** Learners and teams exploring carbon accounting, Python data analysis and energy sustainability.
