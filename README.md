@@ -6,12 +6,6 @@
 - **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/CarbonWise)
 - **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
 
-## 🔗 Project Links
-
-- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
-- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/CarbonWise)
-- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
-
 > **In one minute:** A Streamlit application that estimates electricity-grid carbon intensity from an energy mix and explains the result with visualizations and sustainability suggestions.
 >
 > **Who this is for:** Learners and teams exploring carbon accounting, Python data analysis and energy sustainability.
@@ -105,7 +99,7 @@ CarbonWise/
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/CarbonWise.git
+git clone https://github.com/muhil-amuthan/CarbonWise.git
 ```
 
 Move into the project
@@ -212,7 +206,7 @@ Machine Learning & Full Stack Development Enthusiast
 
 GitHub: https://github.com/muhil-amuthan
 
-LinkedIn:https://www.linkedin.com/in/muhil-amuthan-m
+LinkedIn: https://www.linkedin.com/in/muhil-amuthan-m
 
 ---
 
